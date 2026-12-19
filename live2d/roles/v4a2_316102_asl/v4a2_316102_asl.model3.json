@@ -1,0 +1,200 @@
+{
+  "Version": 3,
+  "Name": "v4a2_316102_asl",
+  "FileReferences": {
+    "Moc": "v4a2_316102_asl.moc3",
+    "Textures": [
+      "textures/316102_asl_00.png",
+      "textures/316102_asl_01.png",
+      "textures/glow_026_zn.png",
+      "textures/noise_021_tps.png",
+      "textures/object_691503_dzx.png"
+    ],
+    "DisplayInfo": null,
+    "Physics": null,
+    "Motions": {
+      "b_chayao": [
+        {
+          "File": "motions/b_chayao.motion3.json"
+        }
+      ],
+      "b_chayao1": [
+        {
+          "File": "motions/b_chayao1.motion3.json"
+        }
+      ],
+      "b_chayao2": [
+        {
+          "File": "motions/b_chayao2.motion3.json"
+        }
+      ],
+      "b_chayao3": [
+        {
+          "File": "motions/b_chayao3.motion3.json"
+        }
+      ],
+      "b_diantou": [
+        {
+          "File": "motions/b_diantou.motion3.json"
+        }
+      ],
+      "b_idle": [
+        {
+          "File": "motions/b_idle.motion3.json"
+        }
+      ],
+      "b_sikao": [
+        {
+          "File": "motions/b_sikao.motion3.json"
+        }
+      ],
+      "b_taishou": [
+        {
+          "File": "motions/b_taishou.motion3.json"
+        }
+      ],
+      "b_waitou": [
+        {
+          "File": "motions/b_waitou.motion3.json"
+        }
+      ],
+      "b_yanjing": [
+        {
+          "File": "motions/b_yanjing.motion3.json"
+        }
+      ],
+      "b_yaotou": [
+        {
+          "File": "motions/b_yaotou.motion3.json"
+        }
+      ],
+      "t_bizui": [
+        {
+          "File": "motions/t_bizui.motion3.json"
+        }
+      ],
+      "t_deyi": [
+        {
+          "File": "motions/t_deyi.motion3.json"
+        }
+      ],
+      "t_deyi_bizui": [
+        {
+          "File": "motions/t_deyi_bizui.motion3.json"
+        }
+      ],
+      "t_idle": [
+        {
+          "File": "motions/t_idle.motion3.json"
+        }
+      ],
+      "t_jingjie": [
+        {
+          "File": "motions/t_jingjie.motion3.json"
+        }
+      ],
+      "t_jingjie_bizui": [
+        {
+          "File": "motions/t_jingjie_bizui.motion3.json"
+        }
+      ],
+      "t_jingya": [
+        {
+          "File": "motions/t_jingya.motion3.json"
+        }
+      ],
+      "t_jingya_bizui": [
+        {
+          "File": "motions/t_jingya_bizui.motion3.json"
+        }
+      ],
+      "t_kaixin": [
+        {
+          "File": "motions/t_kaixin.motion3.json"
+        }
+      ],
+      "t_kaixin_bizui": [
+        {
+          "File": "motions/t_kaixin_bizui.motion3.json"
+        }
+      ],
+      "t_shiluo": [
+        {
+          "File": "motions/t_shiluo.motion3.json"
+        }
+      ],
+      "t_shiluo_bizui": [
+        {
+          "File": "motions/t_shiluo_bizui.motion3.json"
+        }
+      ]
+    },
+    "Expressions": [
+      {
+        "Name": "e_deyi",
+        "File": "expressions/e_deyi.exp3.json"
+      },
+      {
+        "Name": "e_idle",
+        "File": "expressions/e_idle.exp3.json"
+      },
+      {
+        "Name": "e_jingjie",
+        "File": "expressions/e_jingjie.exp3.json"
+      },
+      {
+        "Name": "e_jingya",
+        "File": "expressions/e_jingya.exp3.json"
+      },
+      {
+        "Name": "e_shiluo",
+        "File": "expressions/e_shiluo.exp3.json"
+      },
+      {
+        "Name": "e_kaixin",
+        "File": "expressions/e_kaixin.exp3.json"
+      },
+      {
+        "Name": "e_deyi",
+        "File": "expressions/e_deyi.exp3.json"
+      },
+      {
+        "Name": "e_jingya",
+        "File": "expressions/e_jingya.exp3.json"
+      },
+      {
+        "Name": "e_idle",
+        "File": "expressions/e_idle.exp3.json"
+      },
+      {
+        "Name": "e_kaixin",
+        "File": "expressions/e_kaixin.exp3.json"
+      },
+      {
+        "Name": "e_shiluo",
+        "File": "expressions/e_shiluo.exp3.json"
+      },
+      {
+        "Name": "e_jingjie",
+        "File": "expressions/e_jingjie.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeROpen",
+        "ParamEyeROpen2"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}
